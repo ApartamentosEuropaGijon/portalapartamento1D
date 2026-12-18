@@ -4,20 +4,20 @@
     <meta charset="utf-8">
     <meta name="robots" content="noindex">
 	
-    <title>Portal Plaza Europa</title>
+    <title>Portal Plaza Europa 2I</title>
  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
     <script>
         $(document).ready(function(){
            $('#reset').click(function(){
               console.log('click')
-	      fetch('https://apartamentos.lacorolla.com.es/logshelly/?pin=Apartamento', { mode: 'no-cors'})
+	      fetch('https://apartamentos.lacorolla.com.es/logshelly/?pin=Propiedad', { mode: 'no-cors'})
 	      $.post("https://shelly-63-eu.shelly.cloud/device/relay/control",
                         {
                         channel:"0",
                         turn:"on",
-id:"441793a406e0",
-auth_key:"MTdlZDdhdWlk657371AE811D4EF772FDE104C2557FE8F9DE85DED7259950A724495FE6BF209611BC14779210CDDF"
-                       },
+                        id:"441793a406e0",
+                        auth_key:"MTdlZDdhdWlk657371AE811D4EF772FDE104C2557FE8F9DE85DED7259950A724495FE6BF209611BC14779210CDDF"
+                        },
                function(data, status){
                    if(status!="success"){
                        alert("Parece que algo va mal, contacte con la propiedad. Something seems to go wrong. Call the property owner");
